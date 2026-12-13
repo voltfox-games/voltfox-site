@@ -1,4 +1,4 @@
-// Bubble Vortex page: entrances, the sky crossfade, the playable ring round the core, the chest loop, the launch note.
+// Core Pop page: entrances, the sky crossfade, the playable ring round the core, the chest loop.
 (() => {
   const reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
 
@@ -158,13 +158,4 @@
     const vio = new IntersectionObserver(([e]) => { if (e.isIntersecting && !reduce) vid.play().catch(() => {}); else vid.pause(); });
     vio.observe(vid);
   }
-
-  // 5. The launch note: a mailto with the visitor's address written into the body.
-  const form = document.getElementById('launch-form');
-  form.addEventListener('submit', (e) => {
-    e.preventDefault();
-    const email = document.getElementById('email').value.trim();
-    const body = 'Please write to ' + email + ' on the day Bubble Vortex comes out.';
-    location.href = 'mailto:support@voltfoxgames.com?subject=' + encodeURIComponent('Bubble Vortex launch') + '&body=' + encodeURIComponent(body);
-  });
 })();
