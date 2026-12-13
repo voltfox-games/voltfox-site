@@ -1,4 +1,4 @@
-# app-ads.txt for voltfoxgames.com - Galactic Blocks, Bubble Vortex, Tangent (shared accounts).
+# app-ads.txt for voltfoxgames.com - Galactic Blocks, Core Pop, Tangent (shared accounts).
 # Sources 2026-12-11: AdMob (support@ publisher), Unity Ads org settings list, ironSource docs list. Recheck the reseller lists now and then.
 OWNERDOMAIN=voltfoxgames.com
 
